@@ -1,1 +1,1 @@
-branch Master
+conflict is resolved
